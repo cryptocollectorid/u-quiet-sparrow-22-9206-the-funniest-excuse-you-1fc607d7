@@ -1,0 +1,1 @@
+{"description":"The Funniest Excuse You Overslept With — one line, 120 characters max.","engines":{"node":">=22"},"license":"MIT","name":"u-quiet-sparrow-22-9206-the-funniest-excuse-you-1fc607d7","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
